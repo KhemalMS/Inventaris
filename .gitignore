@@ -30,3 +30,7 @@ Thumbs.db
 # IDE
 .vscode/
 .idea/
+
+server/uploads/
+client/public/logo-pln*.png
+client/public/logo-pln*.svg
