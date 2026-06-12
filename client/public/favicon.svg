@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <!-- Yellow Square Background -->
+  <rect x="5" y="5" width="150" height="150" rx="8" fill="#FFD600"/>
+  
+  <!-- Blue Waves -->
+  <path d="M20 100 Q40 88 60 100 Q80 112 100 100 Q120 88 140 100" 
+        stroke="#00AEEF" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M20 118 Q40 106 60 118 Q80 130 100 118 Q120 106 140 118" 
+        stroke="#00AEEF" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M20 136 Q40 124 60 136 Q80 148 100 136 Q120 124 140 136" 
+        stroke="#00AEEF" stroke-width="7" fill="none" stroke-linecap="round"/>
+  
+  <!-- Red Lightning Bolt -->
+  <polygon points="100,15 50,78 78,78 55,150 125,65 92,65" fill="#E30613"/>
+</svg>

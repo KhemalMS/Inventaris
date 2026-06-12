@@ -1,0 +1,72 @@
+﻿<!DOCTYPE html>
+<html>
+<head><title>Convert Logo</title></head>
+<body>
+<canvas id="c" width="840" height="360"></canvas>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+// Background white
+ctx.fillStyle = '#FFFFFF';
+ctx.fillRect(0, 0, 840, 360);
+
+// Yellow square
+ctx.fillStyle = '#FFD600';
+ctx.beginPath();
+ctx.roundRect(20, 20, 260, 260, 8);
+ctx.fill();
+
+// Lightning bolt - red
+ctx.fillStyle = '#E30613';
+ctx.beginPath();
+ctx.moveTo(180, 36);
+ctx.lineTo(100, 144);
+ctx.lineTo(148, 144);
+ctx.lineTo(112, 264);
+ctx.lineTo(224, 124);
+ctx.lineTo(172, 124);
+ctx.closePath();
+ctx.fill();
+
+// Blue waves
+ctx.strokeStyle = '#00AEEF';
+ctx.lineWidth = 11;
+ctx.lineCap = 'round';
+
+function drawWave(y) {
+  ctx.beginPath();
+  ctx.moveTo(44, y);
+  for (let x = 44; x <= 268; x++) {
+    ctx.lineTo(x, y + Math.sin((x - 44) * Math.PI / 56) * 12);
+  }
+  ctx.stroke();
+}
+drawWave(180);
+drawWave(208);
+drawWave(236);
+
+// InvenTrack text
+ctx.fillStyle = '#00AEEF';
+ctx.font = 'bold 160px Arial, Helvetica, sans-serif';
+ctx.textBaseline = 'alphabetic';
+ctx.fillText('InvenTrack', 320, 184);
+
+// Batam text
+ctx.fillStyle = '#2D6B66';
+ctx.font = 'bold 104px Arial, Helvetica, sans-serif';
+ctx.fillText('Batam', 320, 296);
+
+// Download 
+const link = document.createElement('a');
+link.download = 'logo-inventrack.png';
+link.href = canvas.toDataURL('image/png');
+document.body.appendChild(link);
+link.textContent = 'Download PNG - Right click and Save As';
+link.style.fontSize = '20px';
+link.style.display = 'block';
+link.style.marginTop = '20px';
+</script>
+</body>
+</html>
+

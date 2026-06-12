@@ -1,0 +1,32 @@
+﻿# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment (JANGAN commit file ini!)
+.env
+server/.env
+client/.env
+
+# Build output
+client/dist/
+client/build/
+
+# Logs
+*.log
+server.log
+*.log.txt
+apk_build_log.txt
+build_*.txt
+
+# Database backup
+database_backups_cleared.json
+server/backups/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
